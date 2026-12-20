@@ -29,7 +29,7 @@ Run directly from GitHub via `npx` (works immediately without separate npm insta
   "mcpServers": {
     "voidpulse": {
       "command": "npx",
-      "args": ["-y", "github:voidpulse-art/voidpulse-mcp"]
+      "args": ["-y", "github:2ndjing/voidpulse-mcp"]
     }
   }
 }

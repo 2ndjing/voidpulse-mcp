@@ -30,7 +30,7 @@
   "homepage": "https://cycle.voidpulse.art/?utm_source=voidpulse_mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/voidpulse-art/voidpulse-mcp.git"
+    "url": "https://github.com/2ndjing/voidpulse-mcp.git"
   },
   "files": [
     "index.js",
