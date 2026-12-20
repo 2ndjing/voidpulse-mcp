@@ -1,0 +1,43 @@
+{
+  "name": "voidpulse-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for astronomical True Solar Time calibration, 24 Solar Terms chronobiology pacing, and Song-Dynasty binary 64-hexagram situational decision matrices.",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "voidpulse-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "solar-terms",
+    "true-solar-time",
+    "iching",
+    "chronobiology",
+    "calendar",
+    "ics"
+  ],
+  "author": "VOIDPULSE (hello@voidpulse.art)",
+  "license": "MIT",
+  "homepage": "https://cycle.voidpulse.art/?utm_source=voidpulse_mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/voidpulse-art/voidpulse-mcp.git"
+  },
+  "files": [
+    "index.js",
+    "Dockerfile",
+    "smithery.yaml",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
